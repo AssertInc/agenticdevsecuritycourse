@@ -43,3 +43,5 @@ Build a **read-only document assistant** that can search an approved document se
 - Capstone report and limitations: **20%**
 
 Keep exercises in a local, intentionally designed test environment; do not test against systems or data without authorization.
+
+©️ AsssertInc. [Website](https://assertinc.com)
